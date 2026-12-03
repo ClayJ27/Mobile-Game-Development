@@ -18,6 +18,13 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private string title_screen = "TitleScreen";
     [SerializeField] private string credits_screen = "CreditsScreen";
 
+
+    public void LevelSelect()
+    {
+        Handheld.Vibrate();
+        SceneManager.LoadScene(level_select); //Loads the level select screen
+    }
+
     public void TestLevel()
     {
         Handheld.Vibrate();
