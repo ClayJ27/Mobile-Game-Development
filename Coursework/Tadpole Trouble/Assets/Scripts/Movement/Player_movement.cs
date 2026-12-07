@@ -16,15 +16,15 @@ public class player_movement : MonoBehaviour
     //public Animator animations;
     public InputActionReference move;
     //public InputActionReference restart;
-    //public InputActionReference pause;
+    public InputActionReference pause;
     //public InputActionReference menu;
     //public InputActionReference close; //Closing the pause menu
     private Vector2 _moveDirection;
-    //public GameObject pauseMenu;
+    public GameObject pauseMenu;
     //public GameObject settingsMenu;
-    //public GameObject buttonDisplay;
-    //bool paused;
-    //bool menuOpen;
+    public GameObject buttonDisplay;
+    public bool paused;
+    public bool menuOpen;
 
 
 
@@ -34,25 +34,25 @@ public class player_movement : MonoBehaviour
 
     void Start()
     {
-        //paused = false; //starts the game unpaused
-        //menuOpen = false; //starts the game with the settings menu closed
+        paused = false; //starts the game unpaused
+        menuOpen = false; //starts the game with the settings menu closed
     }
 
     // Update is called once per frame
     void Update()
     {
-        //if (paused == true)
-        //{
-        //pauseMenu.SetActive(true);
-        //buttonDisplay.SetActive(false);
-        //Time.timeScale = 0;
-        //}
-        //else
-        //{
-        //pauseMenu.SetActive(false);
-        //buttonDisplay.SetActive(true);
-        //Time.timeScale = 1;
-        //}
+        if (paused == true)
+        {
+        pauseMenu.SetActive(true);
+        buttonDisplay.SetActive(false);
+        Time.timeScale = 0;
+        }
+        else
+        {
+        pauseMenu.SetActive(false);
+        buttonDisplay.SetActive(true);
+        Time.timeScale = 1;
+        }
         //if (menuOpen == true)
         //{
         //settingsMenu.SetActive(true);
@@ -70,17 +70,17 @@ public class player_movement : MonoBehaviour
         //{
         //SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex); //Reloads the game when restart button is pressed
         //}
-        //if (pause.action.triggered)
-        //{
-        //if (paused == false)
-        //{
-        //paused = true;
-        //}
-        //else
-        //{
-        //paused = false;
-        //}
-        //}
+        if (pause.action.triggered)
+        { 
+            if (paused == false)
+            {
+                paused = true;
+            }
+            else
+            {
+                paused = false;
+            }
+        }
         //if (menu.action.triggered)
         //{
         //menuOpen = true;
