@@ -1,4 +1,6 @@
+using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class EnemyDamaging : MonoBehaviour
 {
@@ -6,19 +8,39 @@ public class EnemyDamaging : MonoBehaviour
     public player_movement playerMovement;
     public Automatic_movement automaticMovement;
     public SpriteRenderer playerSprite;
-    public int levelIndex;
-    public float elapsedSeconds;
+    public GameObject gameOver;
+    public GameObject buttonDisplay;
+    public bool dead;
+
+
+    void Start()
+    {
+        dead = false; 
+        gameOver.SetActive(false);
+    }
+
+
+    void Update()
+    {
+        if (dead == true)
+        {
+            gameOver.SetActive(true);
+            buttonDisplay.SetActive(false);
+            Time.timeScale = 0;
+        }
+    }
+
 
     void OnTriggerEnter2D(Collider2D other) 
     {
         if (other.CompareTag("Enemy"))
         {
             Destroy(other.gameObject);
-            ProgressStore.Instance.Tracker.OnEnemyDefeated();
-            ProgressStore.Instance.Tracker.OnLevelCompleted(levelIndex, elapsedSeconds);
             playerSprite.enabled = false;
             playerMovement.enabled = false;
             automaticMovement.enabled = false;
+            dead = true;
+
         }
 
     }
