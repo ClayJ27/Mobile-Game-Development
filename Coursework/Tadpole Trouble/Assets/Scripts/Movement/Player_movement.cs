@@ -1,5 +1,6 @@
 using System;
 using System.Runtime.InteropServices;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.EnhancedTouch;
@@ -99,4 +100,8 @@ public class player_movement : MonoBehaviour
 
     }
 
+    void OnApplicationPause(bool pauseStatus)
+    {
+        paused = true;
+    }
 }
