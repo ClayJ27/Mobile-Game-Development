@@ -581,64 +581,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 404914015}
   m_CullTransparentMesh: 1
---- !u!1 &516010001
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 516010003}
-  - component: {fileID: 516010002}
-  m_Layer: 0
-  m_Name: SceneController
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &516010002
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 516010001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ff372cfeabc5fec43b2cbae899ad8302, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
-  level_select: LevelSelect
-  test_level: TestLevel
-  level_1: Level 1
-  level_2: Level 2
-  level_3: Level 3
-  level_4: Level 4
-  level_5: Level 5
-  level_6: Level 6
-  level_7: Level 7
-  level_8: Level 8
-  level_9: Level 9
-  level_10: Level 10
-  title_screen: TitleScreen
-  credits_screen: CreditsScreen
---- !u!4 &516010003
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 516010001}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 654.0113, y: 286.7605, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &609849006
 GameObject:
   m_ObjectHideFlags: 0
@@ -667,15 +609,15 @@ RectTransform:
   m_GameObject: {fileID: 609849006}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 5.892479, y: 1.7506231, z: 2.917462}
+  m_LocalScale: {x: 2.6934752, y: 0.8002166, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 798208370}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -2, y: -1113}
+  m_AnchoredPosition: {x: -11.646, y: -484.38}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &609849008
@@ -722,7 +664,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 516010002}
+      - m_Target: {fileID: 2141411274}
         m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
         m_MethodName: TitleScreen
         m_Mode: 1
@@ -939,15 +881,15 @@ RectTransform:
   m_GameObject: {fileID: 638927967}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 404914016}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -218, y: 410}
+  m_AnchoredPosition: {x: -110.39, y: 211.81}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &638927969
@@ -994,7 +936,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 516010002}
+      - m_Target: {fileID: 2141411274}
         m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
         m_MethodName: Level3
         m_Mode: 1
@@ -1072,15 +1014,15 @@ RectTransform:
   m_GameObject: {fileID: 639425249}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 617554973}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 244, y: -390}
+  m_AnchoredPosition: {x: 100.83, y: -153.87}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &639425251
@@ -1126,7 +1068,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 639425252}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2141411274}
+        m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
+        m_MethodName: Level8
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &639425252
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1193,15 +1147,15 @@ RectTransform:
   m_GameObject: {fileID: 748079408}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1434687200}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -218, y: -790}
+  m_AnchoredPosition: {x: -110.39, y: -336.67}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &748079410
@@ -1247,7 +1201,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 748079411}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2141411274}
+        m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
+        m_MethodName: Level9
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &748079411
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1706,15 +1672,15 @@ RectTransform:
   m_GameObject: {fileID: 1044384037}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1190214444}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -218, y: 10}
+  m_AnchoredPosition: {x: -110.39, y: 28.974}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1044384039
@@ -1761,7 +1727,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 516010002}
+      - m_Target: {fileID: 2141411274}
         m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
         m_MethodName: Level5
         m_Mode: 1
@@ -2330,12 +2296,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1080, y: 1920}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -2376,18 +2342,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1385549730}
-  - {fileID: 1973751319}
-  - {fileID: 639425250}
-  - {fileID: 748079409}
-  - {fileID: 2093994960}
-  - {fileID: 1629690359}
-  - {fileID: 1716247720}
-  - {fileID: 609849007}
-  - {fileID: 638927968}
-  - {fileID: 1472544496}
-  - {fileID: 1044384038}
-  - {fileID: 1336320361}
+  - {fileID: 2044944159}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2422,14 +2377,14 @@ RectTransform:
   m_GameObject: {fileID: 1336320360}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 4.019655, y: 4.019655, z: 4.019655}
+  m_LocalScale: {x: 1.8374001, y: 1.8374001, z: 1.8374001}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 80, y: 1128}
+  m_AnchoredPosition: {x: 25.877, y: 540}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1336320362
@@ -2617,15 +2572,15 @@ RectTransform:
   m_GameObject: {fileID: 1385549729}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1697463343}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -218, y: 810}
+  m_AnchoredPosition: {x: -110.39, y: 394.65}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1385549731
@@ -2672,7 +2627,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 516010002}
+      - m_Target: {fileID: 2141411274}
         m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
         m_MethodName: Level1
         m_Mode: 1
@@ -3003,15 +2958,15 @@ RectTransform:
   m_GameObject: {fileID: 1472544495}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 756185029}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 244, y: 410}
+  m_AnchoredPosition: {x: 100.83, y: 211.81}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1472544497
@@ -3058,7 +3013,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 516010002}
+      - m_Target: {fileID: 2141411274}
         m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
         m_MethodName: Level4
         m_Mode: 1
@@ -3307,15 +3262,15 @@ RectTransform:
   m_GameObject: {fileID: 1629690358}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1830326199}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -218, y: -390}
+  m_AnchoredPosition: {x: -110.39, y: -153.87}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1629690360
@@ -3361,7 +3316,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1629690361}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2141411274}
+        m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
+        m_MethodName: Level7
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1629690361
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3565,15 +3532,15 @@ RectTransform:
   m_GameObject: {fileID: 1716247719}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 403155727}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 244, y: 810}
+  m_AnchoredPosition: {x: 100.83, y: 394.65}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1716247721
@@ -3620,7 +3587,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 516010002}
+      - m_Target: {fileID: 2141411274}
         m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
         m_MethodName: Level2
         m_Mode: 1
@@ -4033,15 +4000,15 @@ RectTransform:
   m_GameObject: {fileID: 1973751318}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1876989332}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 244, y: 10}
+  m_AnchoredPosition: {x: 100.83, y: 28.974}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1973751320
@@ -4087,7 +4054,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1973751321}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2141411274}
+        m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
+        m_MethodName: Level6
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1973751321
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4183,6 +4162,66 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 649f78a5ebe90f74ebe83f6819941e45, type: 3}
+--- !u!1 &2044944158
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2044944159}
+  - component: {fileID: 2044944160}
+  m_Layer: 0
+  m_Name: SafeArea
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2044944159
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2044944158}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.5, y: 1.5, z: 1.5}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1385549730}
+  - {fileID: 1716247720}
+  - {fileID: 638927968}
+  - {fileID: 1472544496}
+  - {fileID: 1044384038}
+  - {fileID: 1973751319}
+  - {fileID: 1629690359}
+  - {fileID: 639425250}
+  - {fileID: 748079409}
+  - {fileID: 2093994960}
+  - {fileID: 1336320361}
+  - {fileID: 609849007}
+  m_Father: {fileID: 1288060936}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 1960.3324, y: 1100.6157}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2044944160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2044944158}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2f553fec8af3a443a180e2009f847de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SafeAreaFitter
 --- !u!1 &2068986217
 GameObject:
   m_ObjectHideFlags: 0
@@ -4405,15 +4444,15 @@ RectTransform:
   m_GameObject: {fileID: 2093994959}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.917462, y: 2.917462, z: 2.917462}
+  m_LocalScale: {x: 1.3335832, y: 1.3335832, z: 1.3335832}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1146716424}
-  m_Father: {fileID: 1288060936}
+  m_Father: {fileID: 2044944159}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 244, y: -790}
+  m_AnchoredPosition: {x: 100.83, y: -336.67}
   m_SizeDelta: {x: 139.3381, y: 122.9786}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2093994961
@@ -4459,7 +4498,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2093994962}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2141411274}
+        m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
+        m_MethodName: Level10
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2093994962
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4612,6 +4663,74 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 649f78a5ebe90f74ebe83f6819941e45, type: 3}
+--- !u!1001 &2141411273
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1666.8883
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1373.7439
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4886721608923322327, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_Name
+      value: SceneController
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+--- !u!114 &2141411274 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8407842719654030853, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+  m_PrefabInstance: {fileID: 2141411273}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff372cfeabc5fec43b2cbae899ad8302, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::sceneChanger
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4619,7 +4738,6 @@ SceneRoots:
   - {fileID: 2068986220}
   - {fileID: 1288060936}
   - {fileID: 1070293557}
-  - {fileID: 516010003}
   - {fileID: 1053558045}
   - {fileID: 781307005}
   - {fileID: 2100518971}
@@ -4637,3 +4755,4 @@ SceneRoots:
   - {fileID: 1476007729}
   - {fileID: 1991182000}
   - {fileID: 381533526}
+  - {fileID: 2141411273}

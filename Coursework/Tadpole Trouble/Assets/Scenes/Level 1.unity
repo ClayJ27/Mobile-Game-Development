@@ -119,6 +119,74 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &81163863
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1666.8883
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1373.7439
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3184110657055212223, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4886721608923322327, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+      propertyPath: m_Name
+      value: SceneController
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+--- !u!114 &81163864 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8407842719654030853, guid: ece00333d7ca1934ebb7f1888ff7449c, type: 3}
+  m_PrefabInstance: {fileID: 81163863}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff372cfeabc5fec43b2cbae899ad8302, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::sceneChanger
 --- !u!1 &158605739
 GameObject:
   m_ObjectHideFlags: 0
@@ -1080,9 +1148,49 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2995047084323198201, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 81163864}
+    - target: {fileID: 2995047084323198201, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LevelSelect
+      objectReference: {fileID: 0}
+    - target: {fileID: 3921374154200659438, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 81163864}
+    - target: {fileID: 3921374154200659438, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Level1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4190096622813282113, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 81163864}
+    - target: {fileID: 4190096622813282113, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: TitleScreen
+      objectReference: {fileID: 0}
     - target: {fileID: 6161497578901848881, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_Name
       value: Level Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 6350375085214081435, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 81163864}
+    - target: {fileID: 6350375085214081435, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LevelSelect
+      objectReference: {fileID: 0}
+    - target: {fileID: 7427350442143983301, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 81163864}
+    - target: {fileID: 7427350442143983301, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Level1
       objectReference: {fileID: 0}
     - target: {fileID: 8427729177542826625, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_IsActive
@@ -1471,3 +1579,4 @@ SceneRoots:
   - {fileID: 3579022296310544564}
   - {fileID: 1203828589}
   - {fileID: 1702305427}
+  - {fileID: 81163863}
