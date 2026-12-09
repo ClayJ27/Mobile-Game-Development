@@ -1,5 +1,6 @@
 using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.EventSystems;
 
 public class EnemyDamaging : MonoBehaviour
@@ -10,6 +11,8 @@ public class EnemyDamaging : MonoBehaviour
     public SpriteRenderer playerSprite;
     public GameObject gameOver;
     public GameObject buttonDisplay;
+    public AudioSource audioSource;
+    public AudioClip deathSound;
     public bool dead;
 
 
@@ -35,10 +38,12 @@ public class EnemyDamaging : MonoBehaviour
     {
         if (other.CompareTag("Enemy"))
         {
+            Handheld.Vibrate();
             Destroy(other.gameObject);
             playerSprite.enabled = false;
             playerMovement.enabled = false;
             automaticMovement.enabled = false;
+            audioSource.PlayOneShot(deathSound);
             dead = true;
 
         }
