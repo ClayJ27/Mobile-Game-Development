@@ -1,5 +1,6 @@
 using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 
 public class Automatic_movement : MonoBehaviour
@@ -29,14 +30,14 @@ public class Automatic_movement : MonoBehaviour
     void Update()
     {
         rb.transform.Translate(new Vector2(0f, currentSpeed) * Time.deltaTime);
-        if (speed_up.action.triggered && !boosting && can_boost)
+        if (speed_up.action.WasPressedThisFrame() && !boosting && can_boost)
         {
-            boosting = true;
-            currentSpeed = defaultSpeed * 3;
             can_boost = false;
             since_boost = 0;
+            boosting = true;
+            currentSpeed = defaultSpeed * 3;
         }
-        if (speed_up.action.triggered && boosting && !can_boost)
+        if (speed_up.action.WasPressedThisFrame() && boosting && !can_boost)
         {
             boosting = false;
             currentSpeed = defaultSpeed;
@@ -52,5 +53,6 @@ public class Automatic_movement : MonoBehaviour
 
 
     }
+
 
 }
