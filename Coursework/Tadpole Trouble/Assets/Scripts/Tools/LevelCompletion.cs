@@ -1,21 +1,19 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class LevelCompletion : MonoBehaviour
 {
-
-    [SerializeField] private string credits_screen = "CreditsScreen";
-    public int levelIndex;
-    public float elapsedSeconds;
+    public GameObject buttonDisplay;
+    public GameObject completionMenu;
 
 
-    void OnTriggerEnter2D(Collider2D other) // Checks if an enemy has spawned on top of another enemy
+    void OnTriggerEnter2D(Collider2D other) // Checks if the player has passed the goal
     {
         if (other.CompareTag("Goal"))
         {
             Handheld.Vibrate();
-            ProgressStore.Instance.Tracker.OnLevelCompleted(levelIndex, elapsedSeconds);
-
+            Time.timeScale = 0;
+            buttonDisplay.SetActive(false);
+            completionMenu.SetActive(true);
         }
 
     }

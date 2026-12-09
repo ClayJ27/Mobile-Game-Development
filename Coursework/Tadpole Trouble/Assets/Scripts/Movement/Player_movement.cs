@@ -100,6 +100,7 @@ public class player_movement : MonoBehaviour
 
     }
 
+
     void OnApplicationPause(bool pauseStatus)
     {
         paused = true;
@@ -107,10 +108,14 @@ public class player_movement : MonoBehaviour
 
     void OnApplicationFocus(bool hasFocus)
     {
-        if (!hasFocus)
+
+        if (hasFocus)
+        {
+            paused = false;
+        }
+        else
         {
             paused = true;
         }
-
     }
 }
