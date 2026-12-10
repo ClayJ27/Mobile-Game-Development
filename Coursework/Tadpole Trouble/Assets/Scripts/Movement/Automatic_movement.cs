@@ -33,17 +33,16 @@ public class Automatic_movement : MonoBehaviour
         if (speed_up.action.WasPressedThisFrame() && !boosting && can_boost)
         {
             can_boost = false;
-            since_boost = 0;
-            boosting = true;
-            currentSpeed = defaultSpeed * 3;
+            speedUp();
         }
-        if (speed_up.action.WasPressedThisFrame() && boosting && !can_boost)
+        if (speed_up.action.WasPressedThisFrame() && boosting && can_boost)
         {
-            boosting = false;
-            currentSpeed = defaultSpeed;
+            slowDown();
         }
         if (!can_boost)
         {
+            boosting = true;
+            currentSpeed = defaultSpeed * 3;
             since_boost += Time.deltaTime;
             if (since_boost >= boost_cooldown)
             {
@@ -52,7 +51,19 @@ public class Automatic_movement : MonoBehaviour
         }
 
 
+
     }
 
+    void speedUp()
+    {
+        boosting = true;
+        currentSpeed = defaultSpeed * 3;
+    }
+
+    void slowDown()
+    {
+        boosting = false;
+        currentSpeed = defaultSpeed;
+    }    
 
 }
