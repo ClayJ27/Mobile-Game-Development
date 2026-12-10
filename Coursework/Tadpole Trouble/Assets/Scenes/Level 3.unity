@@ -670,6 +670,29 @@ MonoBehaviour:
   completionMenu: {fileID: 756582291}
   audioSource: {fileID: 165455851}
   victorySound: {fileID: 8300000, guid: 6b50aa1e084e1084e88cf6e1fd638d51, type: 3}
+--- !u!114 &372194741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 372194730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fe3e99a99647e74184c4776caf52940, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  level1Completed: 0
+  level2Completed: 0
+  level3Completed: 0
+  level4Completed: 0
+  level5Completed: 0
+  level6Completed: 0
+  level7Completed: 0
+  level8Completed: 0
+  level9Completed: 0
+  level10Completed: 0
+  sceneName: 
 --- !u!1001 &390054950
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1840,6 +1863,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1396080897233031861, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 372194740}
+    - targetCorrespondingSourceObject: {fileID: 1396080897233031861, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 372194741}
   m_SourcePrefab: {fileID: 100100000, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
