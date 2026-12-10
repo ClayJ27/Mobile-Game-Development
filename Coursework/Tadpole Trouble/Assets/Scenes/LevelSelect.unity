@@ -1790,12 +1790,20 @@ PrefabInstance:
       value: Water backdrop
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.6025251
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.6354302
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.6806483
+      value: -0.0339
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.6812916
+      value: 0.0743
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.z

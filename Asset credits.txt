@@ -13,3 +13,5 @@ Level Select Music - https://freesound.org/people/AudioCoffee/sounds/725019/ by 
 Death SFX - https://freesound.org/people/harrietniamh/sounds/415079/ by harrietniamh
 Victory SFX - https://freesound.org/people/Qvantor/sounds/878610/ by Qvantor
 Underwater Assets - https://fethalis.itch.io/underwater-game-assets by fethalis
+Bubble font - https://assetstore.unity.com/packages/2d/fonts/bubble-font-free-version-24987 by Jazz Create Games
+Sun & Sea: Beach Materials Pack - https://assetstore.unity.com/packages/2d/textures-materials/nature/sun-sea-beach-materials-pack-321530 by Shaded Spectrum

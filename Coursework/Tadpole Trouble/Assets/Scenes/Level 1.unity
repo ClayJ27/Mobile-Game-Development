@@ -951,7 +951,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2089361864943956653, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1966117101}
   m_SourcePrefab: {fileID: 100100000, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
 --- !u!1 &266301926 stripped
 GameObject:
@@ -4453,6 +4456,38 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &1966117097 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2089361864943956653, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+  m_PrefabInstance: {fileID: 231217508}
+  m_PrefabAsset: {fileID: 0}
+--- !u!50 &1966117101
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1966117097}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1001 &2028600575
 PrefabInstance:
   m_ObjectHideFlags: 0
