@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: -9003887907228232540}
   - component: {fileID: 4141059258062226502}
   - component: {fileID: 3548428193765503593}
+  - component: {fileID: 7852350509172612852}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -109,6 +110,11 @@ MonoBehaviour:
   horizontalSpeed: 5
   verticalSpeed: 0
   move: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  pause: {fileID: 0}
+  pauseMenu: {fileID: 0}
+  buttonDisplay: {fileID: 0}
+  paused: 0
+  menuOpen: 0
 --- !u!50 &4141059258062226502
 Rigidbody2D:
   serializedVersion: 5
@@ -151,3 +157,17 @@ MonoBehaviour:
   currentSpeed: 0
   defaultSpeed: 0
   speed_up: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  boosting: 0
+  can_boost: 0
+--- !u!114 &7852350509172612852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1396080897233031861}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff38dcca8c2efd640b5cdbe95885602e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::fishSpawner

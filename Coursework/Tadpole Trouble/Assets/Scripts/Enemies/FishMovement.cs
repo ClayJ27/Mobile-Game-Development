@@ -10,6 +10,7 @@ public class FishMovement : MonoBehaviour
     void Start()
     {
         fishRB = GetComponent<Rigidbody2D>();
+        movementSpeed = 2;
     }
 
     // Update is called once per frame
