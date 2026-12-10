@@ -282,7 +282,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &160772902
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -503,6 +503,7 @@ MonoBehaviour:
   level9Completed: 0
   level10Completed: 0
   sceneName: 
+  frameTarget: 30
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
