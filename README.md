@@ -81,3 +81,7 @@ Victory SFX - https://freesound.org/people/Qvantor/sounds/878610/ by Qvantor
 Underwater Assets - https://fethalis.itch.io/underwater-game-assets by fethalis
 
 Fish Asset Pack - https://kenney.nl/assets/fish-pack
+
+Bubble font - https://assetstore.unity.com/packages/2d/fonts/bubble-font-free-version-24987 by Jazz Create Games
+
+Sun & Sea: Beach Materials Pack - https://assetstore.unity.com/packages/2d/textures-materials/nature/sun-sea-beach-materials-pack-321530 by Shaded Spectrum
