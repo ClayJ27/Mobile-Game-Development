@@ -17,8 +17,9 @@ Developer mode may not be accessible on your iPhone unless it has been paired wi
 9. When your iPhone reboots you will be asked if you are ready to enable Developer Mode, simply enter in your passcode to enable it
 10. Developer Mode should now be active but if you would like to be certain, open the Settings app and scroll to the very bottom of the page, if the very last item on the page is Developer than Developer Mode is enabled
 11. Open the following link if you are reading on the device you intend to download the game to or scan the following QR code with the camera of the iPhone you plan to install to if you are reading on a different device:
-https://builds.rdsoftware.uk/i/_JvMr33moSGG9qujzu3MrR1m
-<img width="94" height="106" alt="image" src="https://github.com/user-attachments/assets/e8b281d6-31f6-43c5-a749-d920ebec70b9" />
+https://builds.rdsoftware.uk/i/X783cyf03v7OzCY2o29Q0GCM
+<img width="92" height="107" alt="image" src="https://github.com/user-attachments/assets/db03a9e1-aa83-4448-a455-2f03ffb1be9e" />
+
 
 
 (The link and QR code will be updated as new builds are created)
