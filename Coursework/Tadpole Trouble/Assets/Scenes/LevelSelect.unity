@@ -2303,7 +2303,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8372806572678253181, guid: d98802fdf37983f41af97b5eee1a5c35, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2089221590}
   m_SourcePrefab: {fileID: 100100000, guid: d98802fdf37983f41af97b5eee1a5c35, type: 3}
 --- !u!1 &1288060932
 GameObject:
@@ -4416,6 +4419,33 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &2089221587 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8372806572678253181, guid: d98802fdf37983f41af97b5eee1a5c35, type: 3}
+  m_PrefabInstance: {fileID: 1284549283}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2089221590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2089221587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae74a2614364eba4e9a778776399abe0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonVisibility
+  level1Button: {fileID: 1385549729}
+  level2Button: {fileID: 1716247719}
+  level3Button: {fileID: 638927967}
+  level4Button: {fileID: 1472544495}
+  level5Button: {fileID: 1044384037}
+  level6Button: {fileID: 1973751318}
+  level7Button: {fileID: 1629690358}
+  level8Button: {fileID: 639425249}
+  level9Button: {fileID: 748079408}
+  level10Button: {fileID: 2093994959}
 --- !u!1001 &2092891522
 PrefabInstance:
   m_ObjectHideFlags: 0

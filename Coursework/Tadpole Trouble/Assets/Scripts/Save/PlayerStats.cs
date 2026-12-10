@@ -19,6 +19,7 @@ public class PlayerStats : MonoBehaviour
     public bool level10Completed;
     private Scene currentScene;
     public string sceneName;
+    public int frameTarget = 30;
 
 
     void Start()
@@ -104,6 +105,8 @@ public class PlayerStats : MonoBehaviour
         level8Completed = data.level8Completed;
         level9Completed = data.level9Completed;
         level10Completed = data.level10Completed;
+        frameTarget = data.frameTarget;
+        Application.targetFrameRate = frameTarget;
 
     }
 
@@ -123,4 +126,16 @@ public class PlayerStats : MonoBehaviour
         saveData(); //Ensures the data is deleted permenantly 
     }
 
+    public void lowFramesSetting()
+    {
+        frameTarget = 30;
+        saveData();
+    }
+
+
+    public void highFramesSetting()
+    {
+        frameTarget = 60;
+        saveData();
+    }
 }

@@ -17,6 +17,7 @@ public class SceneChanger : MonoBehaviour
     [SerializeField] private string level_10 = "Level 10";
     [SerializeField] private string title_screen = "TitleScreen";
     [SerializeField] private string credits_screen = "CreditsScreen";
+    [SerializeField] private string settings_screen = "Settings";
 
 
     public void LevelSelect()
@@ -90,6 +91,11 @@ public class SceneChanger : MonoBehaviour
         SceneManager.LoadScene(credits_screen); //Loads the credits screen
     }
 
+
+    public void SettingsScreen()
+    {
+        SceneManager.LoadScene(settings_screen); //Loads the settings screen
+    }
 
 }
 //Scripting help from https://www.youtube.com/watch?v=gSfdCke3684

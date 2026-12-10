@@ -16,6 +16,7 @@ public class PlayerData
     public bool level8Completed = false;
     public bool level9Completed = false;
     public bool level10Completed = false;
+    public int frameTarget = 30;
 
     public PlayerData(PlayerStats player)
     {
@@ -29,5 +30,6 @@ public class PlayerData
         level8Completed = player.level8Completed;
         level9Completed = player.level9Completed;
         level10Completed = player.level10Completed;
+        frameTarget = player.frameTarget;
     }
 }
