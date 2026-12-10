@@ -13,6 +13,7 @@ public class fishSpawner : MonoBehaviour
         if (other.CompareTag("Spawner"))
         {
             Instantiate(fish, spawnPos.position, spawnPos.rotation); //Creates a fish at the attached spawn location
+
         }
 
     }

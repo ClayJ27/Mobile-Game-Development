@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8936541287031157093}
   - component: {fileID: 951333271815415171}
+  - component: {fileID: -374658863699408554}
   m_Layer: 0
   m_Name: Water backdrop
   m_TagString: Untagged
@@ -81,8 +82,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.10950897, g: 0.25584552, b: 0.7106918, a: 1}
+  m_Sprite: {fileID: -8483731395159641348, guid: de69b97fe170aed45a42bce3ecf13996, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -91,3 +92,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &-374658863699408554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2089361864943956653}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f7868146bb02a94fa91c39ed47e580f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Automatic_movement
+  currentSpeed: 0
+  defaultSpeed: 0
+  speed_up: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  boosting: 0
+  can_boost: 0

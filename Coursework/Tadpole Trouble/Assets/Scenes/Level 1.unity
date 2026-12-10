@@ -901,12 +901,20 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.6716618
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.67179537
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.23526394
+      value: 0.1842
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.3744045
+      value: -0.1353
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1321,6 +1329,7 @@ MonoBehaviour:
   audioSource: {fileID: 983797240}
   victorySound: {fileID: 8300000, guid: 6b50aa1e084e1084e88cf6e1fd638d51, type: 3}
   cameraMovement: {fileID: 519420033}
+  backgroundMovement: {fileID: 0}
 --- !u!114 &372194741
 MonoBehaviour:
   m_ObjectHideFlags: 0

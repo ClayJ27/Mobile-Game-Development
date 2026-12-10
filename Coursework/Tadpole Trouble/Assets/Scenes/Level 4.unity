@@ -392,12 +392,20 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.718329
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.76399446
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.23526394
+      value: 0.033
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.3744045
+      value: 0.0611
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.z
@@ -541,6 +549,8 @@ MonoBehaviour:
   completionMenu: {fileID: 1454876431}
   audioSource: {fileID: 1850117957}
   victorySound: {fileID: 8300000, guid: 6b50aa1e084e1084e88cf6e1fd638d51, type: 3}
+  cameraMovement: {fileID: 0}
+  backgroundMovement: {fileID: 0}
 --- !u!114 &372194741
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -564,6 +574,7 @@ MonoBehaviour:
   level9Completed: 0
   level10Completed: 0
   sceneName: 
+  frameTarget: 30
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0

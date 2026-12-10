@@ -9,6 +9,7 @@ public class LevelCompletion : MonoBehaviour
     public AudioSource audioSource;
     public AudioClip victorySound;
     public Automatic_movement cameraMovement;
+    public Automatic_movement backgroundMovement;
 
 
     void OnTriggerEnter2D(Collider2D other) // Checks if the player has passed the goal
@@ -21,6 +22,7 @@ public class LevelCompletion : MonoBehaviour
             buttonDisplay.SetActive(false);
             completionMenu.SetActive(true);
             cameraMovement.enabled = false;
+            backgroundMovement.enabled = false;
         }
  
     }

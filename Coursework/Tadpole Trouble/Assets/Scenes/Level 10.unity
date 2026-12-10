@@ -263,12 +263,20 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5843285
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.734033
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.23526394
+      value: 0.0003
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.3744045
+      value: -0.1289
       objectReference: {fileID: 0}
     - target: {fileID: 8936541287031157093, guid: 80bbfba8a9122dd4ca62b1276b456e93, type: 3}
       propertyPath: m_LocalPosition.z
@@ -718,6 +726,8 @@ MonoBehaviour:
   completionMenu: {fileID: 350618467}
   audioSource: {fileID: 1460991161}
   victorySound: {fileID: 8300000, guid: 6b50aa1e084e1084e88cf6e1fd638d51, type: 3}
+  cameraMovement: {fileID: 0}
+  backgroundMovement: {fileID: 0}
 --- !u!114 &372194741
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -741,6 +751,7 @@ MonoBehaviour:
   level9Completed: 0
   level10Completed: 0
   sceneName: 
+  frameTarget: 30
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1571,7 +1582,7 @@ CapsuleCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1660580312}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -1598,8 +1609,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.010341883, y: -0.010342002}
-  m_Size: {x: 1.0206838, y: 1.0206845}
+  m_Offset: {x: 0.024049044, y: -0.010342002}
+  m_Size: {x: 3.0494156, y: 3.0494156}
   m_Direction: 0
 --- !u!1 &2144397515
 GameObject:
@@ -1764,6 +1775,22 @@ PrefabInstance:
     - target: {fileID: 2867310497067493537, guid: ff39e82954f63b041abf87a7cd9f970f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3101317603355829068, guid: ff39e82954f63b041abf87a7cd9f970f, type: 3}
+      propertyPath: m_Size.x
+      value: 3.1383917
+      objectReference: {fileID: 0}
+    - target: {fileID: 3101317603355829068, guid: ff39e82954f63b041abf87a7cd9f970f, type: 3}
+      propertyPath: m_Size.y
+      value: 1.6990895
+      objectReference: {fileID: 0}
+    - target: {fileID: 3101317603355829068, guid: ff39e82954f63b041abf87a7cd9f970f, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.054831862
+      objectReference: {fileID: 0}
+    - target: {fileID: 3101317603355829068, guid: ff39e82954f63b041abf87a7cd9f970f, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.020561457
       objectReference: {fileID: 0}
     - target: {fileID: 5446131739416545829, guid: ff39e82954f63b041abf87a7cd9f970f, type: 3}
       propertyPath: m_Name
