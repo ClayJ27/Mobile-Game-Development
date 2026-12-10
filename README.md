@@ -45,3 +45,22 @@ https://builds.rdsoftware.uk/i/_JvMr33moSGG9qujzu3MrR1m
 | iPhone 18 Pro Max, iOS 27.2.1 | App frame rate in gameplay (30fps cap)     | The game stays locked at this frame rate not dropping a single frame                                             | As expected                                                        | None                         | Pass, 10 Dec          |
 | iPhone 18 Pro Max, iOS 27.2.1 | App frame rate in gameplay (60fps cap)     | The game stays locked at this frame rate not dropping a single frame                                             | As expected                                                        | None                         | Pass, 10 Dec          |
 | iPhone 18 Pro Max, iOS 27.2.1 | Saves persist between updates              | All unlocked levels from the previous build are unlocked in the newest build                                     | As expected                                                        | None                         | Pass, 10 Dec          |
+
+
+**Asset Credits**
+Level 1 Music - https://freesound.org/people/Migfus20/sounds/560468/ by Migfus20
+Level 2 Music - https://freesound.org/people/sunbnu/sounds/781718/ by sunbnu
+Level 3 Music - https://freesound.org/people/AlgoTunes/sounds/423322/ by AlgoTunes
+Level 4 Music - https://freesound.org/people/Migfus20/sounds/560450/ by Migfus20
+Level 5 Music - https://freesound.org/people/eardeer/sounds/427454/ by eardeer
+Level 6 Music - https://freesound.org/people/AudioCoffee/sounds/722837/ by Audio Coffee
+Level 7 Music - https://freesound.org/people/AndreyPsyche/sounds/561547/ by AndreyPsyche
+Level 8 Music - https://freesound.org/people/TheoJT/sounds/511437/ by TheoJT
+Level 9 Music - https://freesound.org/people/shortiefoeva2/sounds/405219/ by shortiefoeva2
+Level 10 Music - https://freesound.org/people/SieuAmThanh/sounds/431801/ by SieuAmThanh
+Title Music - https://freesound.org/people/Fission9/sounds/504641/ by Fission09
+Level Select Music - https://freesound.org/people/AudioCoffee/sounds/725019/ by AudioCoffee 
+Death SFX - https://freesound.org/people/harrietniamh/sounds/415079/ by harrietniamh
+Victory SFX - https://freesound.org/people/Qvantor/sounds/878610/ by Qvantor
+Underwater Assets - https://fethalis.itch.io/underwater-game-assets by fethalis
+Fish Asset Pack - https://kenney.nl/assets/fish-pack
