@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 4141059258062226502}
   - component: {fileID: 3548428193765503593}
   - component: {fileID: 7852350509172612852}
+  - component: {fileID: 39263578517400803}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -172,4 +173,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::fishSpawner
   fish: {fileID: 0}
-  spawnPos: {fileID: 0}
+--- !u!114 &39263578517400803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1396080897233031861}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4464ebcc31c489f448686f7c23448aad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'

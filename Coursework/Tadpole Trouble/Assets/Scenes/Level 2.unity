@@ -480,6 +480,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fe33823d7462a6c40a801bd7fc3721e7, type: 3}
+--- !u!224 &340717402 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 218502075849391821, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 1382399381}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &372194730 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1396080897233031861, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
@@ -620,6 +625,22 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.6027518, y: 0.25339413}
   m_EdgeRadius: 0
+--- !u!114 &372194750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 372194730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4464ebcc31c489f448686f7c23448aad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerManager
+  JoystickSize: {x: 200, y: 200}
+  Joystick: {fileID: 1181027846}
+  playerNavMeshAgent: {fileID: 0}
+  MovementAmount: {x: 0, y: 0}
 --- !u!1001 &472142208
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1176,6 +1197,30 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fe33823d7462a6c40a801bd7fc3721e7, type: 3}
+--- !u!1 &1181027844 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8761573198326141398, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 1382399381}
+  m_PrefabAsset: {fileID: 0}
+--- !u!224 &1181027845 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 7770043427580147916, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 1382399381}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1181027846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1181027844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36170d150fc01f24d87315297b75e6df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  joyStickObj: {fileID: 1181027845}
+  stick: {fileID: 340717402}
 --- !u!1 &1203828585
 GameObject:
   m_ObjectHideFlags: 0
@@ -1707,7 +1752,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8761573198326141398, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1181027846}
   m_SourcePrefab: {fileID: 100100000, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
 --- !u!1 &1382399382 stripped
 GameObject:
@@ -2168,6 +2216,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1396080897233031861, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 372194745}
+    - targetCorrespondingSourceObject: {fileID: 1396080897233031861, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 372194750}
   m_SourcePrefab: {fileID: 100100000, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
