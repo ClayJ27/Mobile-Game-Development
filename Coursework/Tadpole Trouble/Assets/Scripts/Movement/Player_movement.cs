@@ -131,7 +131,7 @@ public class player_movement : MonoBehaviour
             //Ensures the player only moves horizontally, prevents player from falling instead of rising
             tilt[1] = 0;
             tilt[2] = 0;
-            rb.linearVelocity = tilt;
+            rb.linearVelocity = tilt * horizontalSpeed;
         }    
 
     }
