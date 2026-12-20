@@ -28,6 +28,7 @@ public class player_movement : MonoBehaviour
     public bool paused;
     public bool menuOpen;
     public bool gyroEnabled;
+    public Image tiltButton;
 
 
 
@@ -39,6 +40,16 @@ public class player_movement : MonoBehaviour
     {
         paused = false; //starts the game unpaused
         menuOpen = false; //starts the game with the settings menu closed
+
+        //Makes it so the tilt controls option is only available on compatible devices
+        if (UnityEngine.InputSystem.Accelerometer.current != null)
+        {
+            tiltButton.gameObject.SetActive(true);
+        }
+        else
+        {
+            tiltButton.gameObject.SetActive(false);
+        }
     }
 
     // Update is called once per frame
@@ -117,6 +128,9 @@ public class player_movement : MonoBehaviour
         }
         else
         {
+            //Ensures the player only moves horizontally, prevents player from falling instead of rising
+            tilt[1] = 0;
+            tilt[2] = 0;
             rb.linearVelocity = tilt;
         }    
 
@@ -143,7 +157,7 @@ public class player_movement : MonoBehaviour
 
     public void changeGyro()
     {
-        if (UnityEngine.InputSystem.Accelerometer.current != null && !gyroEnabled)
+        if (!gyroEnabled)
         {
             InputSystem.EnableDevice(Accelerometer.current);
             gyroEnabled = true;

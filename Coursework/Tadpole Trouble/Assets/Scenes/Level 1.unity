@@ -687,6 +687,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &115951731 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 701297630481273678, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 1702305427}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &116718653
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5081,6 +5092,10 @@ PrefabInstance:
       propertyPath: pauseMenu
       value: 
       objectReference: {fileID: 1702305429}
+    - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      propertyPath: tiltButton
+      value: 
+      objectReference: {fileID: 115951731}
     - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
       propertyPath: buttonDisplay
       value: 
