@@ -3995,6 +3995,18 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: LevelSelect
       objectReference: {fileID: 0}
+    - target: {fileID: 7089547065700528836, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 372194733}
+    - target: {fileID: 7089547065700528836, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: changeGyro
+      objectReference: {fileID: 0}
+    - target: {fileID: 7089547065700528836, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: player_movement, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 7286175749107235032, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 

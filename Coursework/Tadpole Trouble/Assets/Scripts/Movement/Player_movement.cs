@@ -11,6 +11,7 @@ public class player_movement : MonoBehaviour
 {
     public float horizontalSpeed;
     public float verticalSpeed;
+    public Vector3 tilt;
     Rigidbody2D rb;
     float xInput;
     float yInput;
@@ -26,6 +27,7 @@ public class player_movement : MonoBehaviour
     public GameObject buttonDisplay;
     public bool paused;
     public bool menuOpen;
+    public bool gyroEnabled;
 
 
 
@@ -66,7 +68,20 @@ public class player_movement : MonoBehaviour
         //buttonDisplay.SetActive(true);
         //Time.timeScale = 1;
         //}
-        _moveDirection = move.action.ReadValue<Vector2>();
+        if (!gyroEnabled)
+        {
+            _moveDirection = move.action.ReadValue<Vector2>();
+        }
+        else
+        {
+            //Scripting help from https://www.youtube.com/watch?v=yyBp6YA21N0&t=7s
+            tilt = Accelerometer.current.acceleration.ReadValue();
+            //tilt = Input.acceleration.x; // Get horizontal acceleration input without inverting direction
+
+            // Clamp position within specified range
+            float clampedX = Mathf.Clamp(transform.position.x, -7.5f, 7.5f);
+            transform.position = new Vector2(clampedX, transform.position.y);
+        }
         //if (restart.action.triggered)
         //{
         //SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex); //Reloads the game when restart button is pressed
@@ -96,7 +111,14 @@ public class player_movement : MonoBehaviour
     void FixedUpdate()
     {
         //Help with code for setting animations comes from https://www.youtube.com/watch?v=AdQz2wStdLY&t=1s
-        rb.linearVelocity = new Vector2(_moveDirection.x * horizontalSpeed, _moveDirection.y * verticalSpeed);
+        if (!gyroEnabled)
+        {
+            rb.linearVelocity = new Vector2(_moveDirection.x * horizontalSpeed, 0f);
+        }
+        else
+        {
+            rb.linearVelocity = tilt;
+        }    
 
     }
 
@@ -116,6 +138,20 @@ public class player_movement : MonoBehaviour
         else
         {
             paused = true;
+        }
+    }
+
+    public void changeGyro()
+    {
+        if (UnityEngine.InputSystem.Accelerometer.current != null && !gyroEnabled)
+        {
+            InputSystem.EnableDevice(Accelerometer.current);
+            gyroEnabled = true;
+        }
+        else
+        {
+            InputSystem.DisableDevice(Accelerometer.current);
+            gyroEnabled = false;
         }
     }
 }
