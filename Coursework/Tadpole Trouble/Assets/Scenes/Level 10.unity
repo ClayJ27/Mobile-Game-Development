@@ -503,6 +503,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.x
       value: -534
       objectReference: {fileID: 0}
+    - target: {fileID: 2175765308067926760, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 372194733}
+    - target: {fileID: 2175765308067926760, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: resetGyro
+      objectReference: {fileID: 0}
+    - target: {fileID: 2175765308067926760, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: player_movement, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2175765308067926760, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 2995047084323198201, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -668,6 +684,39 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3330200516338362616, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
   m_PrefabInstance: {fileID: 350618463}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &350618468 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6079568204673092324, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 350618463}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &350618469 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6085260053481864733, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 350618463}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &350618470 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 701297630481273678, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 350618463}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &372194730 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1396080897233031861, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
@@ -1877,9 +1926,21 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 6682008457483338406, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
     - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      propertyPath: joystick
+      value: 
+      objectReference: {fileID: 350618469}
+    - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
       propertyPath: pauseMenu
       value: 
       objectReference: {fileID: 350618465}
+    - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      propertyPath: tiltButton
+      value: 
+      objectReference: {fileID: 350618470}
+    - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      propertyPath: resetButton
+      value: 
+      objectReference: {fileID: 350618468}
     - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
       propertyPath: buttonDisplay
       value: 

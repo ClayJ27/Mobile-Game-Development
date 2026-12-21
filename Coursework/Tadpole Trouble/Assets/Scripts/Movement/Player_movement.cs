@@ -29,6 +29,8 @@ public class player_movement : MonoBehaviour
     public bool menuOpen;
     public bool gyroEnabled;
     public Image tiltButton;
+    public Image joystick;
+    public Image resetButton;
 
 
 
@@ -49,6 +51,18 @@ public class player_movement : MonoBehaviour
         else
         {
             tiltButton.gameObject.SetActive(false);
+        }
+
+        //Only shows the on-screen joystick if tilt controls are disabled
+        if (!gyroEnabled)
+        {
+            joystick.gameObject.SetActive(true);
+            resetButton.gameObject.SetActive(false);
+        }
+        else
+        {
+            joystick.gameObject.SetActive(false);
+            resetButton.gameObject.SetActive(true);
         }
     }
 
@@ -128,7 +142,7 @@ public class player_movement : MonoBehaviour
         }
         else
         {
-            //Ensures the player only moves horizontally, prevents player from falling instead of rising
+            //Ensures the player only moves horizontally by only taking X axis movement, prevents player from falling instead of rising
             tilt[1] = 0;
             tilt[2] = 0;
             rb.linearVelocity = tilt * horizontalSpeed;
@@ -161,11 +175,21 @@ public class player_movement : MonoBehaviour
         {
             InputSystem.EnableDevice(Accelerometer.current);
             gyroEnabled = true;
+            resetButton.gameObject.SetActive(true);
+            joystick.gameObject.SetActive(false);
         }
         else
         {
             InputSystem.DisableDevice(Accelerometer.current);
             gyroEnabled = false;
+            resetButton.gameObject.SetActive(false);
+            joystick.gameObject.SetActive(true);
         }
+    }
+
+
+    public void resetGyro() 
+    {
+        tilt[0] = 0; //Resets X axis accelerometer movement
     }
 }

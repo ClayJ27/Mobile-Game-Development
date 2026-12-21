@@ -1503,6 +1503,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -81
       objectReference: {fileID: 0}
+    - target: {fileID: 2175765308067926760, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 372194733}
+    - target: {fileID: 2175765308067926760, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: resetGyro
+      objectReference: {fileID: 0}
+    - target: {fileID: 2175765308067926760, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: player_movement, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2175765308067926760, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 2995047084323198201, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -1643,6 +1659,39 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1173968278928935882, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
   m_PrefabInstance: {fileID: 2059497189}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2059497193 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 701297630481273678, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 2059497189}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &2059497194 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6085260053481864733, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 2059497189}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &2059497195 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6079568204673092324, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
+  m_PrefabInstance: {fileID: 2059497189}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &2144397515
 GameObject:
   m_ObjectHideFlags: 0
@@ -1845,9 +1894,21 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 6682008457483338406, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
     - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      propertyPath: joystick
+      value: 
+      objectReference: {fileID: 2059497194}
+    - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
       propertyPath: pauseMenu
       value: 
       objectReference: {fileID: 2059497191}
+    - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      propertyPath: tiltButton
+      value: 
+      objectReference: {fileID: 2059497193}
+    - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
+      propertyPath: resetButton
+      value: 
+      objectReference: {fileID: 2059497195}
     - target: {fileID: -9003887907228232540, guid: 3687bf5f691e8e34dbcfbb31b158902b, type: 3}
       propertyPath: buttonDisplay
       value: 
