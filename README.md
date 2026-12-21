@@ -3,6 +3,8 @@
 
 (The following instructions are made for iPhone devices only)
 
+**Developer Mode Installation Instructions (All Builds)**
+
 To download Tadpole Trouble your iPhone must first have developer mode enabled. If it is already enabled you may skip ahead to step 11. 
 Developer mode may not be accessible on your iPhone unless it has been paired with a Mac running Xcode. If you have already done this, you may skip to step 5
 
@@ -17,14 +19,8 @@ Developer mode may not be accessible on your iPhone unless it has been paired wi
 9. When your iPhone reboots you will be asked if you are ready to enable Developer Mode, simply enter in your passcode to enable it
 10. Developer Mode should now be active but if you would like to be certain, open the Settings app and scroll to the very bottom of the page, if the very last item on the page is Developer than Developer Mode is enabled
 11. Open the following link if you are reading on the device you intend to download the game to or scan the following QR code with the camera of the iPhone you plan to install to if you are reading on a different device:
-https://builds.rdsoftware.uk/i/C33CxLDm9hq3OBk4R9sJNusT
-<img width="95" height="104" alt="image" src="https://github.com/user-attachments/assets/aac93cad-c7b7-4512-9388-1ce8efceca4b" />
-
-
-
-
-
-
+https://builds.rdsoftware.uk/i/YzBV3LG3NVohxeg4GkqpPccH
+<img width="140" height="159" alt="image" src="https://github.com/user-attachments/assets/28580c5f-26d6-44b7-95c6-6e08d91990dd" />
 
 
 (The link and QR code will be updated as new builds are created)
@@ -36,6 +32,19 @@ https://builds.rdsoftware.uk/i/C33CxLDm9hq3OBk4R9sJNusT
 14. The app should now appear on your Homescreen
     
 15. If the app can't be launched this could be due to potential problems with the Apple servers, look to see if the Apple developer portal is having any issues and, if it is, attempt to reinstall after the problems are resolved
+
+**TestFlight Installation Instructions (Apple Approved Builds Only)**
+
+1. Go to the iPhone app store and download the free Apple app 'TestFlight'
+2. On the app you intend to play the game, use the link https://testflight.apple.com/join/NE85Gsmz
+3. Click the Install button when prompted
+Note: TestFlight builds only last for 90 days after being approved, if no build is available when you try the link, it's possible no build has been uploaded to Apple within the last 90 days.
+
+
+
+
+
+**Testing Table**
 
 | **Device/OS**                 | **Test Case**                              | **Expected**                                                                                                     | **Actual**                                                         | **Fault**                    | **Action**            |
 |-------------------------------|--------------------------------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|------------------------------|-----------------------|
