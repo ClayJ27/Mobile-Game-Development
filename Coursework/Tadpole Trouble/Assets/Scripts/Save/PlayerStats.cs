@@ -3,6 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.SceneManagement;
+using Unity.Services.Core;
+using Unity.Services.Authentication;
+using Unity.Services.CloudSave;
 
 public class PlayerStats : MonoBehaviour
 //Save implementation help from https://www.youtube.com/watch?v=XOjd_qU2Ido&t=40s
@@ -17,6 +20,7 @@ public class PlayerStats : MonoBehaviour
     public bool level8Completed;
     public bool level9Completed;
     public bool level10Completed;
+    public int levelsCompleted;
     private Scene currentScene;
     public string sceneName;
     public int frameTarget = 30;
@@ -125,6 +129,276 @@ public class PlayerStats : MonoBehaviour
 
         saveData(); //Ensures the data is deleted permenantly 
     }
+
+
+    public async void SetupAndSignIn()
+    {
+        await UnityServices.InitializeAsync();
+        await AuthenticationService.Instance.SignInAnonymouslyAsync();
+    }
+
+
+    public async void cloudSave()
+    {
+        if (level10Completed)
+        {
+            levelsCompleted = 10;
+        }
+        else if (level9Completed)
+        {
+            levelsCompleted = 9;
+        }
+        else if (level8Completed)
+        {
+            levelsCompleted = 8;
+        }
+        else if (level7Completed)
+        {
+            levelsCompleted = 7;
+        }
+        else if (level6Completed)
+        {
+            levelsCompleted = 6;
+        }
+        else if (level5Completed)
+        {
+            levelsCompleted = 5;
+        }
+        else if (level4Completed)
+        {
+            levelsCompleted = 4;
+        }
+        else if (level3Completed)
+        {
+            levelsCompleted = 3;
+        }
+        else if (level2Completed)
+        {
+            levelsCompleted = 2;
+        }
+        else if (level1Completed)
+        {
+            levelsCompleted = 1;
+        }
+        else
+        {
+            levelsCompleted = 0;
+        }
+
+        var data = new Dictionary<string, object>{
+            {"currentLevel", levelsCompleted},
+        };
+        try
+        {
+            Debug.Log("Attempting to save data...");
+            await CloudSaveService.Instance.Data.ForceSaveAsync(data);
+            Debug.Log("Save data success!");
+        }
+        catch (ServicesInitializationException e)
+        {
+            // service not initialized
+            Debug.LogError(e);
+        }
+        catch (CloudSaveValidationException e)
+        {
+            // validation error
+            Debug.LogError(e);
+        }
+        catch (CloudSaveRateLimitedException e)
+        {
+            // rate limited
+            Debug.LogError(e);
+        }
+        catch (CloudSaveException e)
+        {
+            Debug.LogError(e);
+        }
+    }
+
+
+    public async void cloudLoad()
+    {
+        var keysToLoad = new HashSet<string> {
+            "currentLevel"
+        };
+        try
+        {
+            var loadedData = await CloudSaveService.Instance.Data.LoadAsync(keysToLoad);
+
+            if (loadedData.TryGetValue("currentLevel", out var loadedLevel))
+            {
+                Debug.Log("Loaded completed levels: " + loadedLevel);
+
+                if (int.Parse(loadedLevel) == 0)
+                {
+                    level1Completed = false;
+                    level2Completed = false;
+                    level3Completed = false;
+                    level4Completed = false;
+                    level5Completed = false;
+                    level6Completed = false;
+                    level7Completed = false;
+                    level8Completed = false;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 1)
+                {
+                    level1Completed = true;
+                    level2Completed = false;
+                    level3Completed = false;
+                    level4Completed = false;
+                    level5Completed = false;
+                    level6Completed = false;
+                    level7Completed = false;
+                    level8Completed = false;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 2)
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = false;
+                    level4Completed = false;
+                    level5Completed = false;
+                    level6Completed = false;
+                    level7Completed = false;
+                    level8Completed = false;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 3)
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = true;
+                    level4Completed = false;
+                    level5Completed = false;
+                    level6Completed = false;
+                    level7Completed = false;
+                    level8Completed = false;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 4)
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = true;
+                    level4Completed = true;
+                    level5Completed = false;
+                    level6Completed = false;
+                    level7Completed = false;
+                    level8Completed = false;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 5)
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = true;
+                    level4Completed = true;
+                    level5Completed = true;
+                    level6Completed = false;
+                    level7Completed = false;
+                    level8Completed = false;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 6)
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = true;
+                    level4Completed = true;
+                    level5Completed = true;
+                    level6Completed = true;
+                    level7Completed = false;
+                    level8Completed = false;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 7)
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = true;
+                    level4Completed = true;
+                    level5Completed = true;
+                    level6Completed = true;
+                    level7Completed = true;
+                    level8Completed = false;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 8)
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = true;
+                    level4Completed = true;
+                    level5Completed = true;
+                    level6Completed = true;
+                    level7Completed = true;
+                    level8Completed = true;
+                    level9Completed = false;
+                    level10Completed = false;
+                }
+                else if (int.Parse(loadedLevel) == 9)
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = true;
+                    level4Completed = true;
+                    level5Completed = true;
+                    level6Completed = true;
+                    level7Completed = true;
+                    level8Completed = true;
+                    level9Completed = true;
+                    level10Completed = false;
+                }
+                else
+                {
+                    level1Completed = true;
+                    level2Completed = true;
+                    level3Completed = true;
+                    level4Completed = true;
+                    level5Completed = true;
+                    level6Completed = true;
+                    level7Completed = true;
+                    level8Completed = true;
+                    level9Completed = true;
+                    level10Completed = true;
+                }
+            }
+            else
+            {
+                Debug.Log("Completed levels not found in cloud save");
+            }
+        }
+        catch (ServicesInitializationException e)
+        {
+            // service not initialized
+            Debug.LogError(e);
+        }
+        catch (CloudSaveValidationException e)
+        {
+            // validation error
+            Debug.LogError(e);
+        }
+        catch (CloudSaveRateLimitedException e)
+        {
+            // rate limited
+            Debug.LogError(e);
+        }
+        catch (CloudSaveException e)
+        {
+            Debug.LogError(e);
+        }
+    }
+
 
     public void lowFramesSetting()
     {
