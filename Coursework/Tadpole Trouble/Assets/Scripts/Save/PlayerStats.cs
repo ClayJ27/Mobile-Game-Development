@@ -400,6 +400,12 @@ public class PlayerStats : MonoBehaviour
     }
 
 
+    public async void cloudDelete()
+    {
+        await CloudSaveService.Instance.Data.ForceDeleteAsync("currentLevel");
+    }
+
+
     public void lowFramesSetting()
     {
         frameTarget = 30;
