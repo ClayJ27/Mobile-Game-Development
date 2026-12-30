@@ -2,20 +2,29 @@ using UnityEngine;
 
 public class EndlessSpawning : MonoBehaviour
 {
-    public GameObject pollution;
-    public GameObject fish;
+
     public float timeSurvived;
     public float timeSinceSpawn;
     public float spawnIntervals;
     public int score;
+    public GameObject pollutionPattern1;
+    public GameObject pollutionPattern2;
+    public GameObject pollutionPattern3;
+    public GameObject pollutionPattern4;
+    public GameObject pollutionPattern5;
+    public GameObject pollutionSpawner;
+    public GameObject fishSpawner;
+    public GameObject fish;
     int enemySelector;
+    int patternSelector;
+    GameObject selectedPattern;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         spawnIntervals = 20;
         timeSurvived = 0;
-        timeSinceSpawn = 0;
+        timeSinceSpawn = 20;
 
     }
 
@@ -50,13 +59,36 @@ public class EndlessSpawning : MonoBehaviour
             
             if(enemySelector == 1)
             {
-                //Transform spawnPosition = other.GetComponent<SpawnPoint>().spawnPos;
-                //Instantiate(fish, spawnPosition.position, spawnPosition.rotation); //Creates a fish at the attached spawn location
+                patternSelector = Random.Range(1, 5);
+
+                if (patternSelector == 1)
+                {
+                    selectedPattern = pollutionPattern1;
+                }
+                else if (patternSelector == 2)
+                {
+                    selectedPattern = pollutionPattern2;
+                }
+                else if (patternSelector == 3)
+                {
+                    selectedPattern = pollutionPattern3;
+                }
+                else if (patternSelector == 4)
+                {
+                    selectedPattern = pollutionPattern4;
+                }
+                else
+                {
+                    selectedPattern = pollutionPattern5;
+                }
+
+                Transform pollutionPosition = pollutionSpawner.GetComponent<SpawnPoint>().spawnPos;
+                Instantiate(selectedPattern, pollutionPosition.position, pollutionPosition.rotation); //Creates the selected pollution pattern at the attached spawn location
             }
             else
             {
-                //Transform spawnPosition = other.GetComponent<SpawnPoint>().spawnPos;
-                //Instantiate(fish, spawnPosition.position, spawnPosition.rotation); //Creates a fish at the attached spawn location
+                Transform fishPosition = fishSpawner.GetComponent<SpawnPoint>().spawnPos;
+                Instantiate(fish, fishPosition.position, fishPosition.rotation); //Creates a fish at the attached spawn location
             }
         }
     }
