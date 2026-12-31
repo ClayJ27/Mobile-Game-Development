@@ -25,7 +25,7 @@ public class EndlessSpawning : MonoBehaviour
         spawnIntervals = 20;
         timeSurvived = 0;
         timeSinceSpawn = 20;
-
+        enemySelector = 0;
     }
 
     // Update is called once per frame
@@ -55,11 +55,11 @@ public class EndlessSpawning : MonoBehaviour
         if (timeSinceSpawn >= spawnIntervals)
         {
             timeSinceSpawn = 0;
-            enemySelector = Random.Range(1, 2);
+            enemySelector = Random.Range(1, 3);
             
             if(enemySelector == 1)
             {
-                patternSelector = Random.Range(1, 5);
+                patternSelector = Random.Range(1, 6);
 
                 if (patternSelector == 1)
                 {
@@ -77,17 +77,17 @@ public class EndlessSpawning : MonoBehaviour
                 {
                     selectedPattern = pollutionPattern4;
                 }
-                else
+                else if (patternSelector == 5)
                 {
                     selectedPattern = pollutionPattern5;
                 }
 
-                Transform pollutionPosition = pollutionSpawner.GetComponent<SpawnPoint>().spawnPos;
+                Transform pollutionPosition = pollutionSpawner.transform;
                 Instantiate(selectedPattern, pollutionPosition.position, pollutionPosition.rotation); //Creates the selected pollution pattern at the attached spawn location
             }
-            else
+            else if(enemySelector == 2)
             {
-                Transform fishPosition = fishSpawner.GetComponent<SpawnPoint>().spawnPos;
+                Transform fishPosition = fishSpawner.transform;
                 Instantiate(fish, fishPosition.position, fishPosition.rotation); //Creates a fish at the attached spawn location
             }
         }

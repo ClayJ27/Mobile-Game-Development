@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2293725601366129869}
+  - component: {fileID: -4010279310218717959}
   m_Layer: 0
   m_Name: Pollution Pattern 5
   m_TagString: Untagged
@@ -34,6 +35,18 @@ Transform:
   - {fileID: 2051603834021396350}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-4010279310218717959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1898112923938577075}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a1770ca430a8af4cad8cc6b925a627d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectDestruction
 --- !u!1001 &635970472057805878
 PrefabInstance:
   m_ObjectHideFlags: 0

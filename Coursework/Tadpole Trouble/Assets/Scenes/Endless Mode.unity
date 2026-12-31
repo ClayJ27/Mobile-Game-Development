@@ -493,7 +493,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8815165277475774924, guid: fe33823d7462a6c40a801bd7fc3721e7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.69
+      value: 2.14
       objectReference: {fileID: 0}
     - target: {fileID: 8815165277475774924, guid: fe33823d7462a6c40a801bd7fc3721e7, type: 3}
       propertyPath: m_LocalPosition.y
@@ -645,7 +645,7 @@ PrefabInstance:
       objectReference: {fileID: 985921772}
     - target: {fileID: 3921374154200659438, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Level10
+      value: EndlessMode
       objectReference: {fileID: 0}
     - target: {fileID: 4190096622813282113, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -685,7 +685,7 @@ PrefabInstance:
       objectReference: {fileID: 985921772}
     - target: {fileID: 7427350442143983301, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Level10
+      value: EndlessMode
       objectReference: {fileID: 0}
     - target: {fileID: 8427729177542826625, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
       propertyPath: m_IsActive
@@ -772,7 +772,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 3330200516338362616, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
@@ -789,11 +790,6 @@ GameObject:
 --- !u!1 &350618466 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1173968278928935882, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
-  m_PrefabInstance: {fileID: 350618463}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &350618467 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3330200516338362616, guid: a96563a04e9c5ed478400e36595a4139, type: 3}
   m_PrefabInstance: {fileID: 350618463}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &350618468 stripped
@@ -931,7 +927,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelCompletion
   buttonDisplay: {fileID: 350618466}
-  completionMenu: {fileID: 350618467}
+  completionMenu: {fileID: 0}
   audioSource: {fileID: 1460991161}
   victorySound: {fileID: 8300000, guid: 6b50aa1e084e1084e88cf6e1fd638d51, type: 3}
   cameraMovement: {fileID: 0}
@@ -977,7 +973,7 @@ MonoBehaviour:
   timeSinceSpawn: 0
   spawnIntervals: 0
   score: 0
-  pollutionPattern1: {fileID: 3305862406422851063, guid: 1689401b56234da4d82adfcf62cfde2c, type: 3}
+  pollutionPattern1: {fileID: 3707045763491894808, guid: 09c1b4cccf0fb5c4fa1f3e3200694998, type: 3}
   pollutionPattern2: {fileID: 3707045763491894808, guid: c9d67ff8f16f6a743bdbd3b3c4522afd, type: 3}
   pollutionPattern3: {fileID: 7133606725106966671, guid: dc81b5b7ffbae604cb59fbe430cd9bc0, type: 3}
   pollutionPattern4: {fileID: 1583898660512808678, guid: 1d32ab3fe775c624cac6a3b52243d709, type: 3}
@@ -1239,7 +1235,7 @@ Transform:
   m_GameObject: {fileID: 604662005}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.04, y: 5.01, z: 0}
+  m_LocalPosition: {x: 0.94, y: 5.01, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
