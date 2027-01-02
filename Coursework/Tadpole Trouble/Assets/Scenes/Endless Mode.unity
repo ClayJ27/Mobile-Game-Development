@@ -973,11 +973,7 @@ MonoBehaviour:
   timeSinceSpawn: 0
   spawnIntervals: 0
   score: 0
-  pollutionPattern1: {fileID: 3707045763491894808, guid: 09c1b4cccf0fb5c4fa1f3e3200694998, type: 3}
-  pollutionPattern2: {fileID: 3707045763491894808, guid: c9d67ff8f16f6a743bdbd3b3c4522afd, type: 3}
-  pollutionPattern3: {fileID: 7133606725106966671, guid: dc81b5b7ffbae604cb59fbe430cd9bc0, type: 3}
-  pollutionPattern4: {fileID: 1583898660512808678, guid: 1d32ab3fe775c624cac6a3b52243d709, type: 3}
-  pollutionPattern5: {fileID: 1898112923938577075, guid: 7a6e45ca1f5a5bd498ebcd55fac26917, type: 3}
+  pollution: {fileID: 9060131552723836796, guid: a5af7a1035653724c833adc8fd4ab4cd, type: 3}
   pollutionSpawner: {fileID: 604662005}
   fishSpawner: {fileID: 281208222}
   fish: {fileID: 5446131739416545829, guid: ff39e82954f63b041abf87a7cd9f970f, type: 3}

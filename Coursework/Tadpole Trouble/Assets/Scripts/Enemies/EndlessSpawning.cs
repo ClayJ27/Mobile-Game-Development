@@ -1,3 +1,4 @@
+using UnityEditor;
 using UnityEngine;
 
 public class EndlessSpawning : MonoBehaviour
@@ -7,17 +8,14 @@ public class EndlessSpawning : MonoBehaviour
     public float timeSinceSpawn;
     public float spawnIntervals;
     public int score;
-    public GameObject pollutionPattern1;
-    public GameObject pollutionPattern2;
-    public GameObject pollutionPattern3;
-    public GameObject pollutionPattern4;
-    public GameObject pollutionPattern5;
+    public GameObject pollution;
     public GameObject pollutionSpawner;
     public GameObject fishSpawner;
     public GameObject fish;
     int enemySelector;
-    int patternSelector;
-    GameObject selectedPattern;
+    private Vector2 screenBounds;
+    private float minSpawn;
+    private float maxSpawn;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,6 +24,11 @@ public class EndlessSpawning : MonoBehaviour
         timeSurvived = 0;
         timeSinceSpawn = 20;
         enemySelector = 0;
+
+        //Gets the correct boundaries for spawning objects for the specific device's screen size
+        screenBounds = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
+        minSpawn = -screenBounds.x;
+        maxSpawn = screenBounds.x;
     }
 
     // Update is called once per frame
@@ -56,34 +59,17 @@ public class EndlessSpawning : MonoBehaviour
         {
             timeSinceSpawn = 0;
             enemySelector = Random.Range(1, 3);
-            
-            if(enemySelector == 1)
+
+            if (enemySelector == 1)
             {
-                patternSelector = Random.Range(1, 6);
-
-                if (patternSelector == 1)
+                for (int objectsSpawned = 0; objectsSpawned < 3; objectsSpawned++) //Creates a set of 3 pollution objects at once
                 {
-                    selectedPattern = pollutionPattern1;
+                    //Spawns the pollution object from the top of the screen at a random X location on the screen
+                    Transform pollutionLocation = pollutionSpawner.transform;
+                    Vector3 pollutionPosition = new Vector3(Random.Range(minSpawn, maxSpawn), 0, 0f); // Chooses random spawn location
+                    pollutionPosition[1] = pollutionLocation.position.y;
+                    Instantiate(pollution, pollutionPosition, Quaternion.identity); //Creates the pollution object at the attached spawn location
                 }
-                else if (patternSelector == 2)
-                {
-                    selectedPattern = pollutionPattern2;
-                }
-                else if (patternSelector == 3)
-                {
-                    selectedPattern = pollutionPattern3;
-                }
-                else if (patternSelector == 4)
-                {
-                    selectedPattern = pollutionPattern4;
-                }
-                else if (patternSelector == 5)
-                {
-                    selectedPattern = pollutionPattern5;
-                }
-
-                Transform pollutionPosition = pollutionSpawner.transform;
-                Instantiate(selectedPattern, pollutionPosition.position, pollutionPosition.rotation); //Creates the selected pollution pattern at the attached spawn location
             }
             else if(enemySelector == 2)
             {
