@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: -8773852408237129814}
   - component: {fileID: 1075460392442225170}
   - component: {fileID: 3101317603355829068}
+  - component: {fileID: 4318440306039034345}
   m_Layer: 0
   m_Name: Fish
   m_TagString: Enemy
@@ -180,3 +181,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.171997, y: 1.6305804}
   m_EdgeRadius: 0
+--- !u!114 &4318440306039034345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5446131739416545829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a1770ca430a8af4cad8cc6b925a627d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectDestruction

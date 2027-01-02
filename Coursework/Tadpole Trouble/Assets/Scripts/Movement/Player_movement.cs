@@ -22,6 +22,7 @@ public class player_movement : MonoBehaviour
     //public InputActionReference menu;
     //public InputActionReference close; //Closing the pause menu
     private Vector2 _moveDirection;
+    private Vector2 screenBounds;
     public GameObject pauseMenu;
     //public GameObject settingsMenu;
     public GameObject buttonDisplay;
@@ -64,6 +65,8 @@ public class player_movement : MonoBehaviour
             joystick.gameObject.SetActive(false);
             resetButton.gameObject.SetActive(true);
         }
+
+        screenBounds = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
     }
 
     // Update is called once per frame
@@ -146,8 +149,13 @@ public class player_movement : MonoBehaviour
             tilt[1] = 0;
             tilt[2] = 0;
             rb.linearVelocity = tilt * horizontalSpeed;
-        }    
+        }
 
+        //Coding help from https://www.youtube.com/watch?v=qnr42UXQ0kc&t=5s
+        float clampedX = Mathf.Clamp(transform.position.x, -screenBounds.x, screenBounds.x);
+        Vector2 playerPosition = transform.position;
+        playerPosition.x = clampedX;
+        transform.position = playerPosition;
     }
 
 
